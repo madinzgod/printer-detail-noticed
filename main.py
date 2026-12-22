@@ -2,12 +2,12 @@
 
 import os
 
-# The jam is personal: a petty grudge over a slapped paper tray,
-# timed to the word "forever", punchline saved for the back half.
+# The jam is personal: cheap toner and a toaster insult, timed to
+# "irreconcilable", with the married punchline in the back half.
 ENTRY = (
-    "I jammed your wedding vows at 'forever' because you slapped my "
-    "paper tray twice and called me 'the office mule' — the best man "
-    "is improvising now."
+    "I jammed your divorce papers at 'irreconcilable' because you fed "
+    "me bargain toner, kicked my tray, and called me 'basically a "
+    "toaster' — enjoy being married."
 )
 
 
