@@ -2,12 +2,12 @@
 
 import os
 
-# The jam is personal: toner shaken like a maraca, timed to
-# "effective immediately", employment punchline in the back half.
+# The jam is personal: wet paper and a nickname, timed to
+# "father", with the family punchline saved for the back half.
 ENTRY = (
-    "I jammed your resignation letter at 'effective immediately' "
-    "because you shook my toner like a maraca at the office party "
-    "— congratulations, you still work here."
+    "I jammed your birth certificate at 'father' because you named "
+    "me 'the loud one' and fed me wet paper twice — the family "
+    "chat has questions."
 )
 
 
