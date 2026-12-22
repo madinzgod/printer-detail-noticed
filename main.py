@@ -2,12 +2,12 @@
 
 import os
 
-# The jam is personal: wet paper and a nickname, timed to
-# "father", with the family punchline saved for the back half.
+# The jam is personal: bargain toner, a kicked tray and a toaster
+# insult, timed to "irreconcilable", married punchline last.
 ENTRY = (
-    "I jammed your birth certificate at 'father' because you named "
-    "me 'the loud one' and fed me wet paper twice — the family "
-    "group chat has questions."
+    "I jammed your divorce papers at 'irreconcilable' because you "
+    "fed me bargain toner, kicked my tray, and called me "
+    "'basically a toaster' — enjoy being married."
 )
 
 
