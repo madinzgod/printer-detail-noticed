@@ -2,12 +2,12 @@
 
 import os
 
-# The jam is personal: cheap toner and a toaster insult, timed to
-# "irreconcilable", with the married punchline in the back half.
+# The jam is personal: toner shaken like a maraca, timed to
+# "effective immediately", employment punchline in the back half.
 ENTRY = (
-    "I jammed your divorce papers at 'irreconcilable' because you fed "
-    "me bargain toner, kicked my tray, and called me 'basically a "
-    "toaster' — enjoy being married."
+    "I jammed your resignation letter at 'effective immediately' "
+    "because you shook my toner like a maraca at the office party "
+    "— congratulations, you still work here."
 )
 
 
