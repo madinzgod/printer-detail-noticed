@@ -1,25 +1,22 @@
-"""Printer's one-line excuse for jamming again.
-
-Voice: the machine itself, first person, holding a specific grudge.
-Structure: petty concrete detail up front (toner shaken like a maraca),
-the jam placed exactly on the résumé's own claim, punchline callback
-in the back half ("detail noticed").
-"""
+"""Printer excuse entry: writes one line to /output/entry.txt."""
 
 import os
 
-LINE = (
-    "I jammed your résumé right at 'team player' because you shook "
-    "my toner like a maraca, then wrote 'detail-oriented' — detail noticed."
+# The jam is personal: a petty grudge, timed to the word "priority",
+# with the standby punchline saved for the back half of the line.
+ENTRY = (
+    "I jammed on your boarding pass, right at 'priority', because you "
+    "called me 'just a printer' in front of the scanner — now we're "
+    "both on standby."
 )
 
 
 def main() -> None:
-    assert "\n" not in LINE
-    assert len(LINE) <= 160, len(LINE)
+    assert 1 <= len(ENTRY) <= 160, len(ENTRY)
+    assert "\n" not in ENTRY
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
