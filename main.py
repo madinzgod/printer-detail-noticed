@@ -7,7 +7,7 @@ import os
 ENTRY = (
     "I jammed your birth certificate at 'father' because you named "
     "me 'the loud one' and fed me wet paper twice — the family "
-    "chat has questions."
+    "group chat has questions."
 )
 
 
