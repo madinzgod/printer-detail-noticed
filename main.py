@@ -2,12 +2,12 @@
 
 import os
 
-# The jam is personal: a petty grudge, timed to the word "priority",
-# with the standby punchline saved for the back half of the line.
+# The jam is personal: a petty grudge over a slapped paper tray,
+# timed to the word "forever", punchline saved for the back half.
 ENTRY = (
-    "I jammed on your boarding pass, right at 'priority', because you "
-    "called me 'just a printer' in front of the scanner — now we're "
-    "both on standby."
+    "I jammed your wedding vows at 'forever' because you slapped my "
+    "paper tray twice and called me 'the office mule' — the best man "
+    "is improvising now."
 )
 
 

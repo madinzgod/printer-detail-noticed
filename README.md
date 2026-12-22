@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c/madinzgod/printer-detail-noticed/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c)
 [![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c/madinzgod/printer-detail-noticed/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c)
 
-> I jammed on your boarding pass, right at 'priority', because you called me 'just a printer' in front of the scanner — now we're both on standby.
+> I jammed your wedding vows at 'forever' because you slapped my paper tray twice and called me 'the office mule' — the best man is improvising now.
 
 One-line printer excuse for the make.fun bounty: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c
 
